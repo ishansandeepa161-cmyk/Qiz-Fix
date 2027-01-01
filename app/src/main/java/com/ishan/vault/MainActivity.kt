@@ -111,7 +111,7 @@ class MainActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == pickRequestCode && resultCode == RESULT_OK) {
-            val uri: Uri? = data?.data ?: return
+            val uri: Uri = data?.data ?: return
             uploadUri(uri)
         }
     }
